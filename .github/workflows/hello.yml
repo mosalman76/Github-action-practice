@@ -5,8 +5,6 @@ name: Hello
   on:
     Workflow_dispatch:
 
-# jobs
-# should be inside the workflow
 # job tells what the workflow should do, there can be one or more than one jobs,hence we write jobs
 # jobs is an object so needs indentation
 
@@ -18,22 +16,7 @@ Jobs:
       # The Emphermal container will have step to execute, hance name those steps and use run: run has the command
     steps:
       -name: say evry one hello
-        run: echo "hellow friends"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        run: echo "hello friends"
 
 
 
